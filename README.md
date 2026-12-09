@@ -42,7 +42,7 @@
 
 ```bash
 # Antigravity 全局 Skills 目录（Windows 示例）
-git clone https://github.com/zacekzhi-design/douyin-script-pro.git C:\Users\HP\.gemini\config\skills\douyin-script-pro
+git clone https://github.com/zacekzhi-design/douyin-script-pro.git %USERPROFILE%\.gemini\config\skills\douyin-script-pro
 
 # 或 Claude Code 全局 Skills 目录
 git clone https://github.com/zacekzhi-design/douyin-script-pro.git ~/.claude/skills/douyin-script-pro
